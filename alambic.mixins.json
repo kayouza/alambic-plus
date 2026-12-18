@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.alambic.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["BrewingStandScreenMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

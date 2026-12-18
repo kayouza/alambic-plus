@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "alambic",
+  "version": "${version}",
+  "name": "Alambic Plus",
+  "description": "Liste toutes les recettes d'alambic et permet de les relancer d'un clic.",
+  "authors": ["Toi"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.alambic.AlambicMod"]
+  },
+  "mixins": ["alambic.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
